@@ -1,1 +1,1 @@
-## Paragrafo III: Disposizioni comuni al personale delle scuole in · lingua slovena delle scuole in lingua tedesca e delle scuole delle localita' ladine.
+## Paragrafo II: Scuole con lingua d'insegnamento tedesca, scuole delle · localita' ladine della provincia di Bolzano e scuole delle localita' ladine della provincia di Trento.

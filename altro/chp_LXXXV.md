@@ -1,1 +1,0 @@
-## Sezione V: Reclutamento del personale docente, direttivo ed ispettivo · delle scuole con lingua d'insegnamento diversa dall'italiano. Paragrafo I: Scuole con lingua d'insegnamento slovena di Trieste e Gorizia.
