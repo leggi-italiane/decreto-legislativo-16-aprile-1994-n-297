@@ -8,8 +8,8 @@
 
 4. Il consiglio di istituto, con propria delibera, approva annualmente un piano di fattibilita' degli interventi didattici ed educativi integrativi, accertando tutte le risorse a tal fine disponibili anche sulla base dei finanziamenti di cui al comma 6.
 
-5. Le attivita' di cui ai commi 1 e 3, ivi compresi gli interventi didattici ed educativi integrativi, sono svolte dai docenti degli istituti. I criteri e le modalita' per la retribuzione delle prestazioni aggiuntive dei docenti sono definiti in sede di contrattazione collettiva nazionale.
+5. Le attivita' di cui ai commi 1 e 3, ivi compresi gli interventi didattici ed educativi integrativi, sono svolte dai docenti degli istituti e rientrano tra le attivita' aggiuntive di cui all'articolo 43 del contratto collettivo nazionale di lavoro del comparto del personale della sucola sottoscritto il 4 agosto 1995, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale n. 207 del 5 settembre 1995.
 
-6. La ripartizione dei finanziamenti disponibili per gli interventi didattici ed educativi integrativi di cui al comma 1, primo periodo, si effettua annualmente con decreto del Ministro della pubblica istruzione per l'assegnazione su base provinciale; la ripartizione fra le unita' scolastiche si effettua con decreti dei provveditori agli studi.
+6. I finanziamenti per le attivita' previste dal comma 5, di cui al decreto-legge 28 giugno 1995, n. 253, convertito, con modificazioni, dalla legge 8 agosto 1995, n. 352, confluiscono nel fondo per il miglioramento dell'offerta formativa e per le prestazioni aggiuntive.
 
 7. Le disposizioni del presente articolo si applicano anche agli istituti e scuole di istruzione secondaria superiore all'estero, nei limiti dei finanziamenti ad essi destinati e con gli adattamenti richiesti dalle particolari esigenze locali.
