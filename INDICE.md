@@ -134,6 +134,7 @@
 - [Art. 114. · Vigilanza sull'adempimento dell'obbligo scolastico](art-114.md)
 - [Capo II · DISPOSIZIONI SULLA SCOLARITA' DEI CITTADINI STRANIERI](altro/chp_XXIV.md)
 - [Art. 115. · Formazione scolastica dei figli di cittadini comunitari residenti in Italia](art-115.md)
+- [Art. 116.](art-116.md)
 - [Capo III · CERTIFICAZIONI SANITARIE PER L'AMMISSIONE ALLA SCUOLA DELL'OBBLIGO](altro/chp_XXV.md)
 - [Art. 117. · Certificazioni](art-117.md)
 - [Parte II · ORDINAMENTO SCOLASTICO TITOLO III LA SCUOLA ELEMENTARE Capo I FINALITA' E ORDINAMENTO DELLA SCUOLA ELEMENTARE](altro/chp_XXVI.md)
