@@ -460,8 +460,6 @@
 - [Art. 388. · Riconoscimento reciproco dei titoli di studio conseguiti in Italia e nella Repubblica di San Marino](art-388.md)
 - [Art. 389. · Formazione scolastica dei figli dei lavoratori migranti comunitari](art-389.md)
 - [art. 390](art-390.md)
-- [Art. 391. · Riconoscimento del diploma di baccellierato internazionale](art-391.md)
-- [Art. 392. · Istituzioni scolastiche idonee al rilascio del diploma di baccellierato internazionale](art-392.md)
 - [Art. 393. · Riconoscimento dei titoli di studio rilasciati dall'International School of Trieste](art-393.md)
 - [Capo II · SCAMBI CULTURALI](altro/chp_LXXIX.md)
 - [Art. 394. · Scambi culturali](art-394.md)
