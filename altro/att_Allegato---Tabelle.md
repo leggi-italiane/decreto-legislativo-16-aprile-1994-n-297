@@ -1,10 +1,12 @@
 ## Tabella n. 1 (articolo 197, comma 8)
 
-TESTO UNICO SCUOLA SECONDARIA SUPERIORE
+TESTO UNICO
 
-Materie che possono formare oggetto della seconda prova scritta, grafica o scritto-grafica
+SCUOLA SECONDARIA SUPERIORE
 
-\>
+Materie che possono formare oggetto della seconda prova scritta,
+
+grafica o scritto-grafica
 
 Maturita'classica
 
@@ -26,7 +28,9 @@ Maturita'magistrale
 
 Maturita'artistica
 
-1) Composizione e sviluppo di un tema architettonico gr.
+1) Composizione e sviluppo di un tema
+
+architettonico gr.
 
 2) Saggio di figura dal vero gr.
 
@@ -48,9 +52,13 @@ Specializzazione: Viticoltura ed enologia
 
 viticolo-enologico sc.
 
-3) Elementi di costruzioni enologiche rurali gr.
+3) Elementi di costruzioni enologiche
 
-4) Estimo rurale con applicazioni viticolo-enologiche sc.
+rurali gr.
+
+4) Estimo rurale con applicazioni
+
+viticolo-enologiche sc.
 
 Istituti tecnici commerciali amministrativi e a indirizzo mercantile 1) Ragioneria sc.
 
@@ -76,13 +84,17 @@ Specializzazione: Amministrazione industriale
 
 3) Lingua straniera sc.
 
-4) Ragioneria e tecnica amministrativa delle aziende industriali sc.
+4) Ragioneria e tecnica amministrativa
+
+delle aziende industriali sc.
 
 Istituti tecnici per periti aziendali e corrispondenti in lingue
 
 estere
 
-1) Tecnica professionale, amministrativa, organizzativa e operativa sc.
+1) Tecnica professionale, amministrativa,
+
+organizzativa e operativa sc.
 
 2) Prima lingua straniera sc.
 
@@ -108,11 +120,15 @@ Indirizzo generale
 
 3) Lingua straniera sc.
 
-4) Esercitazioni pratiche di lavori femminili gr.
+4) Esercitazioni pratiche di lavori
+
+femminili gr.
 
 Indirizzo: Econome-dietiste
 
-1) Contabilita', matematica finanziaria e statistica sc.
+1) Contabilita', matematica finanziaria
+
+e statistica sc.
 
 2) Lingua straniera sc.
 
@@ -142,7 +158,9 @@ Indirizzo: Costruttori
 
 1) Teoria della nave sc.
 
-2) Costruzioni navali e disegno di costruzioni navali gr.
+2) Costruzioni navali e disegno di
+
+costruzioni navali gr.
 
 3) Lingua inglese sc.
 
@@ -182,11 +200,15 @@ Indirizzo: Costruzioni areonautiche
 
 1) Aerotecnica e costruzioni aeronautiche sc.
 
-2) Disegno di costruzioni aeronautiche e studi di fabbricazione sc.
+2) Disegno di costruzioni aeronautiche
 
-gr. Indirizzo: Cronometria
+e studi di fabbricazione sc. gr.
 
-1) Meccanica applicata all'orologeria e disegno sc. gr.
+Indirizzo: Cronometria
+
+1) Meccanica applicata all'orologeria e
+
+disegno sc. gr.
 
 Indirizzo: disegnatori di tessuti
 
@@ -194,7 +216,9 @@ Indirizzo: disegnatori di tessuti
 
 2) Disegno artistico per tessuti gr.
 
-3) Analisi, composizione e fabbricazione dei tessuti sc.
+3) Analisi, composizione e fabbricazione
+
+dei tessuti sc.
 
 Indirizzo: Edilizia
 
@@ -218,13 +242,17 @@ Indirizzo: Elettrotecnica
 
 2) Impianti elettrici e disegno gr.
 
-3) Costruzioni elettromeccaniche, tecnologia e disegno gr.
+3) Costruzioni elettromeccaniche,
+
+tecnologia e disegno gr.
 
 Indirizzo: Energia nucleare
 
 1) Disegno tecnico gr.
 
-2) Elettronica generale e nucleare, misure elettriche sc.
+2) Elettronica generale e nucleare,
+
+misure elettriche sc.
 
 Indirizzo: Fisica industriale
 
@@ -266,7 +294,9 @@ Indirizzo: Industria navalmeccanica
 
 1) Teoria della nave sc.
 
-2) Costruzioni navali, disegno e studi di fabbricazione sc. gr.
+2) Costruzioni navali, disegno e studi
+
+di fabbricazione sc. gr.
 
 Indirizzo: Industria ottica
 
@@ -276,13 +306,17 @@ Indirizzo: Industria ottica
 
 Indirizzo: Industria tessile
 
-1) Analisi, composizione e fabbricazione dei tessuti sc.
+1) Analisi, composizione e fabbricazione
+
+dei tessuti sc.
 
 2) Disegno tessile gr.
 
 Indirizzo: Maglieria
 
-1) Analisi, composizione e fabbricazione delle maglie sc.
+1) Analisi, composizione e fabbricazione
+
+delle maglie sc.
 
 2) Disegno tecnico gr.
 
@@ -294,13 +328,21 @@ Indirizzo: Meccanica
 
 1) Meccanica applicata alle macchine sc.
 
-2) Disegno di costruzioni meccaniche e studi di fabbricazione gr.
+2) Disegno di costruzioni meccaniche
+
+e studi di fabbricazione gr.
 
 Indirizzo: Meccanica di precisione
 
-1) Disegno di costruzioni meccaniche di precisione e relativi studi di fabbricazione sc. gr.
+1) Disegno di costruzioni meccaniche di
 
-2) Tecnologia della meccanica fine e di precisione sc.
+precisione e relativi studi di
+
+fabbricazione sc. gr.
+
+2) Tecnologia della meccanica fine e di
+
+precisione sc.
 
 Indirizzo: Metallurgia
 
@@ -348,9 +390,21 @@ Istituti di istruzione secondaria di 2o grado: tutte le cattedre.
 
 Id.
 
-I passaggi di ruolo possono essere disposti anche da un ruolo ad altro inferiore nei medesimi casi in cui sono consentiti i correlativi passaggi inversi. Detti passaggi sono consentiti altresi' al personale educativo, al personale insegnante diplomato delle scuole secondarie ed artistiche ed al personale insegnante delle scuole materne, fermi restando i requisiti previsti dalla presente tabella.
+I passaggi di ruolo possono essere
 
-Tabella n. 3 (articolo 548) ORGANICI DEL PERSONALE A.T.A. DEI CONVITTI NAZIONALI E DEGLI EDUCANDATI FEMMINILI DELLO STATO, DEI CONVITTI ANNESSI AGLI ISTITUTI TECNICI E PROFESSIONALI, DEGLI ISTITUTI E SCUOLE SPECIALI STATALI
+disposti anche da un ruolo ad altro inferiore nei medesimi casi in cui sono consentiti i correlativi passaggi inversi. Detti passaggi sono consentiti altresi' al personale educativo, al personale insegnante diplomato delle scuole secondarie ed artistiche ed al personale insegnante delle scuole materne, fermi restando i requisiti
+
+previsti dalla presente tabella.
+
+Tabella n. 3 (articolo 548)
+
+ORGANICI DEL PERSONALE A.T.A. DEI CONVITTI NAZIONALI E
+
+DEGLI EDUCANDATI FEMMINILI DELLO STATO, DEI CONVITTI ANNESSI
+
+AGLI ISTITUTI TECNICI E PROFESSIONALI, DEGLI ISTITUTI E SCUOLE
+
+SPECIALI STATALI
 
 Numero del convittori e semiconvittori
 
@@ -520,7 +574,9 @@ Nei convitti con numero di convittori e semiconvittori superiore a 200 il numero
 
 (b) Nei convitti una unita' di personale in piu' per ogni spazio scoperto di 200 mq. oltre i 500, comunque non oltre sei unita'; una unita' ulteriore in piu' per ogni gruppo di 10 locali oltre i 100.
 
-ORGANICI DEL PERSONALE A.T.A. DEI CIRCOLI DIDATTICI DELLE SCUOLE MATERNE ED ELEMENTARI
+ORGANICI DEL PERSONALE A.T.A. DEI CIRCOLI DIDATTICI DELLE
+
+SCUOLE MATERNE ED ELEMENTARI
 
 Numero delle classi o delle sezioni
 
@@ -555,6 +611,12 @@ fino a 10
 1
 
 " 30
+
+1
+
+1
+
+" 35
 
 1
 
@@ -650,7 +712,9 @@ fino a 3
 
 Qualora la scuola funzioni con numero di classi superiori a 24, il numero dei collaboratori amministrativi aumenta di una unita' per ogni gruppo di 8 classi, a partire dalla quinta classe di ogni gruppo, ed il numero degli ausiliari aumenta di una unita' per ogni gruppo di quattro classi, a partire dalla prima classe di ogni gruppo. Le classi di doposcuola o a funzionamento serale concorrono a formare il numero complessivo di classi in rapporto al quale sono determinati gli organici. Qualora nella scuola funzionino corsi integrativi, sperimentali, nonche' di attivita' di educazione permanente, il numero dei collaboratori amministrativi e degli ausiliari e' aumentato di una unita' rispettiva. Qualora la scuola funzioni in piu' sedi (succursali e sezioni staccate) il numero degli ausiliari aumenta di una unita' per ogni succursale e sezione staccata. Nelle scuole fornite di palestra il numero degli ausiliari e' aumentato di 1 o 2 unita' a seconda che vi siano almeno 9 classi o che ve ne siano piu' di 22. Quando la palestra e' comune a piu' scuole le rispettive classi si sommano e gli ausiliari sono assegnati alla scuola che amministra la palestra.
 
-ORGANICI DEL PERSONALE A.T.A. DEI LICEI ARTISTICI E DEGLI ISTITUTI D'ARTE
+ORGANICI DEL PERSONALE A.T.A. DEI LICEI ARTISTICI E DEGLI
+
+ISTITUTI D'ARTE
 
 Numero delle classi
 
