@@ -685,7 +685,6 @@
 - [Art. 591. · Aspettative sindacali e trattamento economico](art-591.md)
 - [Art. 592. · Permessi sindacali](art-592.md)
 - [Art. 593. · Spazi e sedi](art-593.md)
-- [Art. 594. · Ritenute per contributi sindacali](art-594.md)
 - [Art. 595. · Trattenute per scioperi brevi](art-595.md)
 - [Art. 596. · Estensione delle norme di cui alla legge 20 maggio 1970, n. 300](art-596.md)
 - [Art. 597. · Commissioni provinciali e regionali](art-597.md)
