@@ -233,7 +233,6 @@
 - [Art. 194. · Esami finali nella scuola magistrale](art-194.md)
 - [Art. 195. · Esami di qualifica](art-195.md)
 - [Art. 196. · Esami di licenza di maestro d'arte](art-196.md)
-- [Art. 197. · Esami di maturita'](art-197.md)
 - [Capo IV · NORME COMUNI A VARI TIPI DI ESAME](altro/chp_XLI.md)
 - [Art. 198. · Commissioni di esame](art-198.md)
 - [Art. 199. · Norme comuni agli esami di maturita', di abilitazione, di qualifica e di licenza di maestro d'arte](art-199.md)
