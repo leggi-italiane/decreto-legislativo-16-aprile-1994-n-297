@@ -232,6 +232,8 @@
 - [Capo II · CARRIERA SCOLASTICA DEGLI ALUNNI](altro/chp_XXXIX.md)
 - [art. 192](art-192.md)
 - [Art. 193. · Scrutini finali di promozione, esami di idoneita' ed esami integrativi](art-193.md)
+- [Art. 193-bis. · (Interventi didattici ed educativi).](art-193-bis.md)
+- [Art. 193-ter. · (Calendario scolastico e tempi dell'attivita' didattica).](art-193-ter.md)
 - [Capo III · ESAMI FINALI](altro/chp_XL.md)
 - [Art. 194. · Esami finali nella scuola magistrale](art-194.md)
 - [Art. 195. · Esami di qualifica](art-195.md)
