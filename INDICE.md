@@ -41,7 +41,7 @@
 - [Art. 29. · Istituzioni con personalita' giuridica](art-029.md)
 - [Capo VI · NORME COMUNI](altro/chp_IX.md)
 - [Art. 30. · Categorie di eleggibili nei singoli organi collegiali](art-030.md)
-- [Art. 31. · E l e z i o n i](art-031.md)
+- [Art. 31. · Elezioni](art-031.md)
 - [Art. 32. · Liste dei candidati del personale docente e direttivo](art-032.md)
 - [Art. 33. · Svolgimento delle elezioni](art-033.md)
 - [Art. 34. · Nomina dei membri e costituzione degli organi collegiali](art-034.md)
