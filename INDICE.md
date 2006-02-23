@@ -362,7 +362,6 @@
 - [Art. 377. · Riconoscimento dei titoli di studio conseguiti nelle scuole italiane all'estero](art-377.md)
 - [Art. 378. · Titoli di studio conseguiti in scuole italiane all'estero pareggiate o aventi riconoscimento legale](art-378.md)
 - [Art. 379. · Riconoscimento dei titoli di studio conseguiti all'estero dai lavoratori italiani e loro congiunti emigrati](art-379.md)
-- [art. 380](art-380.md)
 - [art. 381](art-381.md)
 - [art. 382](art-382.md)
 - [Art. 383. · Equipollenza dei titoli di studio conseguiti all'estero dai profughi](art-383.md)
