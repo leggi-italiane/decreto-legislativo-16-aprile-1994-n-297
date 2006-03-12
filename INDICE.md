@@ -381,7 +381,7 @@
 - [Art. 397. · Funzione ispettiva](art-397.md)
 - [Capo II · RECLUTAMENTO Sezione I: Norme generali](altro/chp_LXXXII.md)
 - [art. 398](art-398.md)
-- [Art. 399. · (Accesso ai ruoli).](art-399.md)
+- [Art. 399. · Accesso ai ruoli](art-399.md)
 - [Art. 400. · Concorsi per titoli ed esami](art-400.md)
 - [Art. 401. · Graduatorie permanenti](art-401.md)
 - [Art. 402. · Requisiti generali di ammissione](art-402.md)
