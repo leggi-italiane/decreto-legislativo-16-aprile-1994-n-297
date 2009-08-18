@@ -536,7 +536,6 @@
 - [Art. 545. · Qualifiche funzionali](art-545.md)
 - [Art. 546. · Profili professionali](art-546.md)
 - [Art. 547. · Collocazione dei profili professionali nelle qualifiche funzionali](art-547.md)
-- [Art. 548. · Organici](art-548.md)
 - [Art. 549. · Consiglio di amministrazione provinciale](art-549.md)
 - [Capo II · RECLUTAMENTO](altro/chp_CXIV.md)
 - [Art. 550. · Disciplina regolamentare](art-550.md)
