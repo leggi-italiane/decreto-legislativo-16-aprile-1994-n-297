@@ -301,7 +301,6 @@
 - [Capo II · ORDINAMENTO DELL'INSEGNAMENTO DELL'EDUCAZIONE FISICA](altro/chp_LXI.md)
 - [Art. 302. · Organizzazione dell'insegnamento](art-302.md)
 - [Art. 303. · Esoneri dalle esercitazioni pratiche](art-303.md)
-- [Art. 304. · Voto di educazione fisica](art-304.md)
 - [Art. 305. · Sussidi](art-305.md)
 - [Art. 306. · Docenti di educazione fisica a disposizione del CONI](art-306.md)
 - [Art. 307. · Servizi periferici - coordinatore](art-307.md)
