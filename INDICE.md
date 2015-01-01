@@ -301,7 +301,7 @@
 - [Art. 303. · Esoneri dalle esercitazioni pratiche](art-303.md)
 - [Art. 305. · Sussidi](art-305.md)
 - [Art. 306. · Docenti di educazione fisica a disposizione del CONI](art-306.md)
-- [Art. 307. · Servizi periferici - coordinatore](art-307.md)
+- [Art. 307. · (Organizzazione e coordinamento periferico)](art-307.md)
 - [Art. 308. · Ruoli organici e cattedre](art-308.md)
 - [LXII](altro/chp_LXII.md)
 - [Art. 309. · Insegnamento della religione cattolica](art-309.md)
