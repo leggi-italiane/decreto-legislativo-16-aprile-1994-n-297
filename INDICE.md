@@ -15,7 +15,7 @@
 - [Art. 8. · Consiglio di circolo o di istituto e giunta esecutiva](art-008.md)
 - [Art. 9. · Consiglio di circolo o di istituto nelle scuole con particolari finalita'](art-009.md)
 - [Art. 10. · Attribuzioni del consiglio di circolo o di istituto e della giunta esecutiva](art-010.md)
-- [Art. 11. · Comitato per la valutazione del servizio dei docenti](art-011.md)
+- [Art. 11. · (Comitato per la valutazione dei docenti).](art-011.md)
 - [Sezione II: · Assemblee degli studenti e dei genitori](altro/chp_IV.md)
 - [Art. 12. · Diritto di assemblea](art-012.md)
 - [Art. 13. · Assemblee studentesche](art-013.md)
