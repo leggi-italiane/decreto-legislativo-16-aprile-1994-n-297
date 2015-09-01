@@ -440,7 +440,6 @@
 - [Art. 456. · Utilizzazioni in compiti connessi con la scuola](art-456.md)
 - [Art. 457. · Scambio di docenti con altri paesi](art-457.md)
 - [Art. 458. · Mantenimento ad esaurimento](art-458.md)
-- [Art. 459. · (Esoneri e semiesoneri per i docenti con funzioni vicarie).](art-459.md)
 - [Sezione III: Mobilita' del personale direttivo e docente · Paragrafo I: Norme generali](altro/chp_XCIV.md)
 - [Art. 460. · Trasferimenti a domanda e d'ufficio](art-460.md)
 - [Art. 461. · Norme procedurali](art-461.md)
