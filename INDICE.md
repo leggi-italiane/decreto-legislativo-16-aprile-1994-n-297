@@ -277,7 +277,6 @@
 - [Art. 267. · Cumulo di impieghi](art-267.md)
 - [Art. 268. · Competenze in materia di stato giuridico del personale](art-268.md)
 - [Art. 269. · Accesso ai ruoli direttivi e relativi concorsi](art-269.md)
-- [art. 270](art-270.md)
 - [Art. 271. · Commissioni giudicatrici](art-271.md)
 - [Art. 272. · Conferimento delle supplenze](art-272.md)
 - [Art. 273. · Contratti di collaborazione](art-273.md)
