@@ -399,7 +399,7 @@
 - [Art. 417. · Graduatorie](art-417.md)
 - [Art. 418. · Esclusioni](art-418.md)
 - [Art. 419. · (Dirigenti tecnici con funzioni ispettive).](art-419.md)
-- [Art. 420.](art-420.md)
+- [Art. 420. · Concorsi a posti di dirigente tecnico con funzioni ispettive](art-420.md)
 - [Art. 421. · Commissioni esaminatrici](art-421.md)
 - [Art. 422. · Prove d'esame](art-422.md)
 - [Art. 423. · Graduatorie](art-423.md)
