@@ -127,7 +127,7 @@
 - [Art. 111. · Modalita' di adempimento dell'obbligo scolastico](art-111.md)
 - [Art. 112. · Adempimento dell'obbligo scolastico](art-112.md)
 - [Art. 113. · Responsabili dell'adempimento dell'obbligo scolastico](art-113.md)
-- [Art. 114. · Vigilanza sull'adempimento dell'obbligo scolastico](art-114.md)
+- [Art. 114.](art-114.md)
 - [Capo II · DISPOSIZIONI SULLA SCOLARITA' DEI CITTADINI STRANIERI](altro/chp_XXIV.md)
 - [Art. 115. · Formazione scolastica dei figli di cittadini comunitari residenti in Italia](art-115.md)
 - [Art. 116.](art-116.md)
